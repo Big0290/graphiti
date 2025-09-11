@@ -1,0 +1,55 @@
+# Graphiti MCP Server Integration Rules
+
+## MCP Server Usage
+- Always use the Graphiti MCP server for memory operations
+- Prefer MCP tools over direct API calls when available
+- Use background processing for large operations
+
+## Available MCP Tools
+### Core Memory Operations
+- `add_memory()` - Add episodes to memory
+- `search_memory_nodes()` - Search for memory nodes
+- `search_memory_facts()` - Search for memory facts
+- `get_episodes()` - Get recent episodes
+- `crawl_website()` - Crawl websites and store content
+
+### Phase 1: Core Background Processing
+- `get_background_processing_stats()` - Get background processing statistics
+- `queue_episode_for_background_processing()` - Queue episodes with priority
+
+### Phase 2: Intelligent Content Preprocessing
+- `get_phase2_stats()` - Get Phase 2 processing statistics
+- `process_episode_with_intelligent_analysis()` - Process episodes with intelligent analysis
+- `enable_phase2_feature()` - Enable specific Phase 2 features
+- `disable_phase2_feature()` - Disable specific Phase 2 features
+
+### Phase 3: Advanced Analytics and Real-time Monitoring
+- `get_phase3_stats()` - Get Phase 3 analytics and monitoring statistics
+- `get_real_time_monitoring_dashboard()` - Get real-time system monitoring data
+- `generate_comprehensive_analytics_report()` - Generate comprehensive analytics
+- `create_content_report()` - Create content-specific reports with visualizations
+- `export_report()` - Export reports in JSON or CSV format
+
+## Example Usage
+```python
+# Add memory
+await mcp.add_memory(
+    name="Project Configuration",
+    episode_body="Configured Cursor for optimal MCP server integration",
+    group_id="cursor-config"
+)
+
+# Search memory
+results = await mcp.search_memory_nodes(
+    query="cursor configuration",
+    max_nodes=10
+)
+
+# Crawl website
+crawl_result = await mcp.crawl_website(
+    url="https://docs.cursor.com",
+    project_name="cursor-docs",
+    max_depth=3,
+    max_pages=50
+)
+```
